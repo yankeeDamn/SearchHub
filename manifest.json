@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "SearchHub — India Price Comparison",
+  "version": "0.1.0",
+  "description": "Compare category search listings from Amazon India and Flipkart in one view.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "storage",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://www.amazon.in/*",
+    "https://www.flipkart.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "SearchHub",
+    "default_popup": "popup.html"
+  }
+}

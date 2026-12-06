@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SearchHub</title><link rel="stylesheet" href="popup.css"></head>
+<body><main>
+<header><div class="brand"><span class="mark" aria-hidden="true">S</span><div><h1>SearchHub<span> INDIA</span></h1><p>One search. Two stores.</p></div></div><a id="expand" target="_blank" rel="noopener">Expand ↗</a></header>
+<form id="searchForm"><label for="query" class="sr">Search products</label><input id="query" maxlength="160" required placeholder="e.g. black guitar, Samsung phone" type="search"><button id="searchButton" type="submit">Compare</button></form>
+<section id="permission" class="notice" hidden><label><input id="authorized" type="checkbox"> I have permission to retrieve marketplace search data automatically.</label><p>For authorized testing only. You can always open normal store search pages without enabling retrieval.</p></section>
+<div id="direct" class="direct" hidden><a id="amazonLink" target="_blank" rel="noopener noreferrer">Search Amazon ↗</a><a id="flipkartLink" target="_blank" rel="noopener noreferrer">Search Flipkart ↗</a></div>
+<div class="tabs" role="group" aria-label="Store filter"><button data-filter="all" aria-pressed="true">All</button><button data-filter="amazon" aria-pressed="false">Amazon</button><button data-filter="flipkart" aria-pressed="false">Flipkart</button></div>
+<div id="summaries" class="summaries" hidden></div><div id="status" role="status" aria-live="polite">Search for a product category to compare listings.</div><div id="errors" role="alert"></div><section id="results" aria-label="Product results" class="results"></section>
+<footer><p>Lowest retrieved listing price, not an exact SKU match. Verify variant, shipping and final price at checkout.</p><button id="clear" type="button" class="quiet">Clear local data</button></footer>
+</main><script type="module" src="popup.js"></script></body></html>
